@@ -1,1 +1,1 @@
-Welcome to the HMSClient.github.io wiki!
+Welcome to the HMS Client wiki!
